@@ -1,0 +1,14 @@
+{
+  "name": "VeoCommerce AI",
+  "description": "VeoCommerce AI is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://c371204d-de75-4b17-b13b-b489156ddf68.vercel.app",
+  "properties": {
+    "app": {
+      "name": "VeoCommerce AI",
+      "description": "VeoCommerce AI is a Base Mini App built with Zara.",
+      "url": "https://c371204d-de75-4b17-b13b-b489156ddf68.vercel.app",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}

@@ -7,10 +7,10 @@
   "frame": {
     "version": "next",
     "name": "VeoCommerce AI",
-    "homeUrl": "https://veocommerceai.com",
+    "homeUrl": "https://app-156ddf68-8pef.vercel.app",
     "iconUrl": "https://veocommerceai.com/icon.png",
     "splashImageUrl": "https://veocommerceai.com/splash.png",
     "splashBackgroundColor": "#0a1929",
-    "webhookUrl": "https://veocommerceai.com/api/farcaster-webhook"
+    "webhookUrl": "https://app-156ddf68-8pef.vercel.app/api/webhook"
   }
 }
